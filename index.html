@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI图片超清修复 - 老照片一键高清</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI图片超清修复</h1>
+            <p>模糊照片、老照片一键变高清</p>
+        </header>
+
+        <!-- 上传区域 -->
+        <div class="upload-box">
+            <input type="file" id="fileInput" accept="image/*">
+            <label for="fileInput" class="upload-btn">点击上传图片</label>
+        </div>
+
+        <!-- 预览区域 -->
+        <div class="preview-box">
+            <div class="item">
+                <h3>原图</h3>
+                <div id="originImg"></div>
+            </div>
+            <div class="item">
+                <h3>修复后</h3>
+                <div id="resultImg"></div>
+            </div>
+        </div>
+
+        <button id="repairBtn" class="repair-btn">立即高清修复</button>
+
+        <!-- 会员套餐 -->
+        <div class="vip-box">
+            <h2>开通会员 无水印超高清</h2>
+            <div class="vip-list">
+                <div class="vip-item">
+                    <h4>月卡</h4>
+                    <p>¥12.9 /月</p>
+                    <p>无水印·不限次数</p>
+                    <button class="pay-btn">立即开通</button>
+                </div>
+                <div class="vip-item">
+                    <h4>季卡</h4>
+                    <p>¥29.9 /季</p>
+                    <p>性价比首选</p>
+                    <button class="pay-btn">立即开通</button>
+                </div>
+                <div class="vip-item">
+                    <h4>年卡</h4>
+                    <p>¥69.9 /年</p>
+                    <p>永久最划算</p>
+                    <button class="pay-btn">立即开通</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 广告预留位 -->
+        <div class="ad-box">
+            <p>广告合作位（后期可挂广告赚钱）</p>
+        </div>
+
+        <footer>
+            <p>免费版带水印 | 会员无水印超高清批量修复</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
